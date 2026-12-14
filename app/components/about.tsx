@@ -1,7 +1,7 @@
 import {Contact} from "./contact";
 
 interface AboutPageProps {
-  cv: string;
+  cv: string ;
   portfolio: string;
   email: string;
   tel: string;
