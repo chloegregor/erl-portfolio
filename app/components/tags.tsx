@@ -33,7 +33,7 @@ const tagColor: Record<string, [string, string]> = {
     ">
     <span className=" flex flex-col lg:flex-row gap-2">
       <Link href={`/${locale}`}  className={` ${currentTag === "tout" ? "text-red-600" : "hover:text-red-600"}`} scroll={true}> {locale === "fr" ? "TOUT VOIR" : "SEE ALL"}</Link>
-      <Link href={`/${locale}/?tag=expositions`} className={currentTag === "expositions" ? tagColor["Expositions"][0] : tagColor["Expositions"][1]}>{locale === 'fr' ? "ÉXPOSITIONS" : "EXHIBITIONS"}</Link>
+      <Link href={`/${locale}/?tag=expositions`} className={currentTag === "expositions" ? tagColor["Expositions"][0] : tagColor["Expositions"][1]}>{locale === 'fr' ? "ÉXPOSITIONS" : "WORKS"}</Link>
       <Link href={`/${locale}/?tag=performances`} className={currentTag === "performances" ? tagColor["Performances"][0] : tagColor["Performances"][1]}>PERFORMANCES</Link>
     </span>
     <span className=" flex flex-col lg:flex-row gap-2">
