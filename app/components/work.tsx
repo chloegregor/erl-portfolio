@@ -146,14 +146,14 @@ export default function Work({trad, next, prev, locale}: {trad: Trad, next?: str
           </div>
 
           )}
-        <div className={`lg:pl-15 flex flex-col ${medias.length > 0 ? "lg:w-[25%]" : "lg:w-[50%]"}`}>
-          <span className="  flex flex-col gap-2 ">
-            <div id="" className={` flex flex-col text-justify`}>
-              <h2 id=""className=" lg:text-[1.5em] text-[1.2em]">{trad.title}</h2>
+        <div className={`pl-2 flex flex-col-reverse lg:w-[25%]`}>
+          <span className="flex flex-col gap-2 ">
+            <div id="" className={` flex flex-col`}>
+              <h2 id=""className=" lg:text-[1.2em] text-[1.2em]">{trad.title}</h2>
               <span className="text-[0.8em]">{work.year}</span>
 
             </div>
-            <div className="h-[50px]">
+            <div className="">
               <h3 className=" thin ">{trad.subtitle}</h3>
               {work.url && (
                 <a href={work.url} target="_blank" className="text-[0.9em] text-blue-700 underline underline-offset-3 cursor-pointer">{work.url}</a>
@@ -164,7 +164,7 @@ export default function Work({trad, next, prev, locale}: {trad: Trad, next?: str
 
 
       </div>
-      <p className={`whitespace-pre-wrap text-justify lg:w-[75%] lg:pl-[70px] mt-[60px]`}>{trad?.description}</p>
+      <p className={` whitespace-pre-wrap lg:w-[40%] lg:pl-[70px] mt-[60px]`}>{trad?.description}</p>
 
         <div className=" mt-[7%] flex ">
 

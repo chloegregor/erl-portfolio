@@ -14,7 +14,7 @@ const currentTag = searchParams.get('tag') || "tout";
 
 
 const tagColor: Record<string, [string, string]> = {
-  Realisations: ["text-green-400", "hover:text-green-400"],
+  Expositions: ["text-green-400", "hover:text-green-400"],
   Performances: ["text-green-400", "hover:text-green-400"],
   Workshops: ["text-green-400", "hover:text-green-400"],
   Presse: ["text-green-400", "hover:text-green-400"],
@@ -32,14 +32,14 @@ const tagColor: Record<string, [string, string]> = {
     <div className="flex gap-2
     ">
     <span className=" flex flex-col lg:flex-row gap-2">
-      <Link href={`/${locale}`}  className={` ${currentTag === "tout" ? "text-red-600" : "hover:text-red-600"}`} scroll={true}> {locale === "fr" ? "Tout voir" : "See all"}</Link>
-      <Link href={`/${locale}/?tag=realisations`} className={currentTag === "realisations" || currentTag === "Exhibitions" ? tagColor["Realisations"][0] : tagColor["Realisations"][1]}>{locale === 'fr' ? "Réalisations" : "Works"}</Link>
-      <Link href={`/${locale}/?tag=performances`} className={currentTag === "performances" ? tagColor["Performances"][0] : tagColor["Performances"][1]}>Performances</Link>
+      <Link href={`/${locale}`}  className={` ${currentTag === "tout" ? "text-red-600" : "hover:text-red-600"}`} scroll={true}> {locale === "fr" ? "TOUT VOIR" : "SEE ALL"}</Link>
+      <Link href={`/${locale}/?tag=expositions`} className={currentTag === "expositions" ? tagColor["Expositions"][0] : tagColor["Expositions"][1]}>{locale === 'fr' ? "ÉXPOSITIONS" : "EXHIBITIONS"}</Link>
+      <Link href={`/${locale}/?tag=performances`} className={currentTag === "performances" ? tagColor["Performances"][0] : tagColor["Performances"][1]}>PERFORMANCES</Link>
     </span>
     <span className=" flex flex-col lg:flex-row gap-2">
-      <Link href={`/${locale}/?tag=workshops`} className={currentTag === "workshops" ? tagColor["Workshops"][0] : tagColor["Workshops"][1]}>Workshops</Link>
-      <Link href={`/${locale}/?tag=presse`} className={currentTag === "presse" || currentTag === "Press" ? tagColor["Presse"][0] : tagColor["Presse"][1]}>{locale === 'fr' ? "Presse" : "Press"}</Link>
-      <Link href={`/${locale}/?tag=publications`} className={currentTag === "publications" ? tagColor["Publications"][0] : tagColor["Publications"][1]}>Publications</Link>
+      <Link href={`/${locale}/?tag=workshops`} className={currentTag === "workshops" ? tagColor["Workshops"][0] : tagColor["Workshops"][1]}>WORKSHOPS</Link>
+      <Link href={`/${locale}/?tag=presse`} className={currentTag === "presse" ? tagColor["Presse"][0] : tagColor["Presse"][1]}>{locale === 'fr' ? "PRESSE" : "PRESS"}</Link>
+      <Link href={`/${locale}/?tag=publications`} className={currentTag === "publications" ? tagColor["Publications"][0] : tagColor["Publications"][1]}>PUBLICATIONS</Link>
     </span>
     </div>
   )

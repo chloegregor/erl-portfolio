@@ -6,28 +6,9 @@
 }
 
 
-@font-face {
-  font-family: 'BBB_Karrik';
-  src: url('/fonts/BBB_Karrik.woff2') format('woff2'),
-  url('/fonts/BBB_Karrik.woff') format('woff');
-  font-style: normal;
-  font-weight: normal;
-  text-rendering: optimizeLegibility;
-}
-
-@font-face {
-    font-family:'Enby-Gertrude-Roman';
-    src:
-      url('/fonts/Enby_Gertrude_roman.woff2') format('woff2'),
-      url('/fonts/Enby_Gertrude_roman.woff') format('woff'),
-      url('/fonts/Enby_Gertrude_roman-SVG.woff2') format('woff2');
-      font-style: normal;
-    font-weight: normal;
-    text-rendering: optimizeLegibility;
-}
 
 body {
-  font-family: var(--font-noto-sans-kannada);
+  font-family: euphemia;
   font-weight: 300;
   background-color: var(--background);
   color : var(--foreground);
@@ -46,7 +27,7 @@ body {
     transition: transform 4s ease, opacity 0.6s ease;
   }
   .transform:hover{
-    transform: scale(2);
+    transform: scale(5);
     transition:
       transform 2s ease,
       opacity 0.6s ease;
