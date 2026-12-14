@@ -164,7 +164,7 @@ export default function Work({trad, next, prev, locale}: {trad: Trad, next?: str
 
 
       </div>
-      <p className={` whitespace-pre-wrap break-normal lg:w-[40%] lg:pl-[70px] `}>{trad?.description} yoooooo</p>
+      <p className={` whitespace-pre-wrap break-normal lg:w-[40%] lg:pl-[70px] mt-2`}>{trad?.description}</p>
 
         <div className=" mt-[7%] flex ">
 
