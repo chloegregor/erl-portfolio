@@ -49,14 +49,14 @@ export default function CardGrid({ trad, opacity, currentTag}: { trad: Language,
     <div className={`aspect-square  flex flex-col items-${work.placement_x} justify-${work.placement_y}` }key={trad.id}>
       <div id=""className={`
     flex flex-col items-center justify-center gap-3 h-[100%] w-[100%] lg:h-[50%] lg:w-[80%] transform
-    ${ isVisible  ? " opacity-100 " : " opacity-0 disabled"}
+    ${ isVisible  ? " opacity-90" : " opacity-0 disabled"}
   `}>
         <Link href={`/${url}`} className="h-full w-full ">
         {
           illustrationValue && (
             work.illustration?.includes("https://") ? (
               <div className="  relative h-[100%] w-[100%]">
-                <Image src={illustrationValue} alt={trad.title} fill className="object-contain opacity-80"/>
+                <Image src={illustrationValue} alt={trad.title} fill className="object-contain"/>
               </div>
             )
               : textKey && (
