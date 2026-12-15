@@ -36,7 +36,7 @@ const notoSansKannada = Noto_Sans_Kannada({
   variable: '--font-noto-sans-kannada',
 });
 
-const instrumentSans = Instrument_Sans({
+export const instrumentSans = Instrument_Sans({
   subsets: ['latin'],
   weight:['400', '700'],
   variable:'--font-instrument'

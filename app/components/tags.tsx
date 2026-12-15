@@ -29,7 +29,7 @@ const tagColor: Record<string, [string, string]> = {
 
   return (
 
-    <div className="flex gap-2
+    <div className="flex gap-2 text-[0.85em]
     ">
     <span className=" flex flex-col lg:flex-row gap-2">
       <Link href={`/${locale}`}  className={` ${currentTag === "tout" ? "text-red-600" : "hover:text-red-600"}`} scroll={true}> {locale === "fr" ? "TOUT VOIR" : "SEE ALL"}</Link>
