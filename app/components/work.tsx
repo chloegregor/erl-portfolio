@@ -149,7 +149,7 @@ export default function Work({trad, next, prev, locale}: {trad: Trad, next?: str
         <div className={`pl-2 flex flex-col-reverse lg:w-[25%]`}>
           <span className="flex flex-col gap-2 ml-5">
             <div id="" className={` flex flex-col`}>
-              <h2 id=""className=" lg:text-[1.2em] text-[1.2em]">{trad.title}</h2>
+              <h2 id=""className=" lg:text-[1.2em] text-[1.2em] font-bold">{trad.title}</h2>
               <span className="text-[0.8em]">{work.year}</span>
 
             </div>
