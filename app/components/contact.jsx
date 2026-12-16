@@ -12,7 +12,7 @@ export function Contact({ email, tel}) {
   return (
     <div>
     <button className={`cursor-pointer ${isClicked ? "text-green-400" : ""}`} onClick={()=> setIsClicked(!isClicked)}>
-      Contact
+      CONTACT
     </button>
     {isClicked && (
       <div className=" flex gap-2 absolute right-0">

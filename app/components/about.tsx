@@ -13,7 +13,7 @@ export function AboutPage({cv, portfolio, email, tel}: AboutPageProps) {
   return(
     <div className="flex flex-col lg:flex-row gap-2 relative text-[0.9em]" >
       <a href={cv} target="_blank">CV</a>
-      <a href={portfolio} target="_blank">Portfolio</a>
+      <a href={portfolio} target="_blank">PORTFOLIO</a>
       <Contact email={email} tel={tel}/>
     </div>
 
