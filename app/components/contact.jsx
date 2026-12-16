@@ -15,7 +15,7 @@ export function Contact({ email, tel}) {
       CONTACT
     </button>
     {isClicked && (
-      <div className=" flex gap-2 absolute right-0">
+      <div className=" flex gap-2 absolute right-0 text-end">
         <p>{startEmail}@{endEmail}</p>
         <p>{tel}</p>
       </div>
